@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+
+# Data and outputs (excluded as requested)
+/data1/
+/data/
+/outputs/
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Mac / Windows
+.DS_Store
+Thumbs.db
