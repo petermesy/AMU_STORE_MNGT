@@ -15,7 +15,10 @@ node_modules/
 # Data and outputs (excluded as requested)
 /data1/
 /data/
+/Artifacts/
 /outputs/
+/client/
+
 
 # IDEs
 .vscode/

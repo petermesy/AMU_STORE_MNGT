@@ -175,7 +175,7 @@ def build_model_input(model, scaled_sequence, scaler_feature_count):
                         f"Sequence shorter ({seq.shape[0]}) than required timesteps ({timesteps})."
                     )
             if features and seq.shape[1] != features:
-                raise ValueError(
+                raise ValueError(c
                     f"Sequence feature size {seq.shape[1]} does not match model expectation {features}."
                 )
             return seq.reshape(1, seq.shape[0], seq.shape[1])
